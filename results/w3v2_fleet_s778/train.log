@@ -1,0 +1,4 @@
+round 0: blur 0.894 contrast 0.893 noise 0.898 jpeg 0.891
+round 1: blur 0.900 contrast 0.897 noise 0.903 jpeg 0.901
+round 2: blur 0.899 contrast 0.904 noise 0.900 jpeg 0.900
+RESULT w3v2_fleet_s778: acc_mean_4_domains=0.900675 status=ok 

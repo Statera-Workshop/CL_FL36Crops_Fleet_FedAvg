@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "w3v2_fleet_model.pth",
+      "run": "w3v2_fleet",
+      "sha256": "b6844e652ff437dc2d1184848093c9ab0396da72dba782148024e499a0d3c1e4",
+      "bytes": 44852034
+    }
+  ]
+}

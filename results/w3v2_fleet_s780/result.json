@@ -1,0 +1,79 @@
+{
+  "model": "w3v2_fleet_s780",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "acc_mean_4_domains",
+  "value": 0.8945,
+  "baseline": null,
+  "criteria": {
+    "loss_drop": 0.95,
+    "metric_min": 0.7066
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-23 08:46:09",
+  "extra": {
+    "seed": 780,
+    "item": "Fleet_Continual_Learning",
+    "robots": 4,
+    "rounds": 3,
+    "local_steps": 300,
+    "acc_base": {
+      "blur": 0.882,
+      "contrast": 0.0837,
+      "noise": 0.7623,
+      "jpeg": 0.8983
+    },
+    "acc_base_mean": 0.6566,
+    "acc_fleet": {
+      "blur": 0.8983,
+      "contrast": 0.8917,
+      "noise": 0.8977,
+      "jpeg": 0.8903
+    },
+    "acc_fleet_shared_bn": {
+      "blur": 0.8913,
+      "contrast": 0.1087,
+      "noise": 0.8913,
+      "jpeg": 0.883
+    },
+    "fedbn": true,
+    "acc_clean_base": 0.901,
+    "acc_clean_fleet": 0.8813,
+    "acc_local_round0": {
+      "blur": {
+        "blur": 0.8893,
+        "contrast": 0.088,
+        "noise": 0.814,
+        "jpeg": 0.8763
+      },
+      "contrast": {
+        "blur": 0.062,
+        "contrast": 0.8927,
+        "noise": 0.081,
+        "jpeg": 0.0703
+      },
+      "noise": {
+        "blur": 0.8783,
+        "contrast": 0.0757,
+        "noise": 0.8877,
+        "jpeg": 0.8823
+      },
+      "jpeg": {
+        "blur": 0.8847,
+        "contrast": 0.09,
+        "noise": 0.8833,
+        "jpeg": 0.8927
+      }
+    },
+    "crops_train": 16000,
+    "crops_test": 3000,
+    "peak_vram_gb": 1.09,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.022460507611847588,
+  "last10_loss": 0.010209933459474187,
+  "steps": 3600,
+  "gpu_h": 0.104,
+  "end": "2026-12-23 08:52:25"
+}
