@@ -35,6 +35,8 @@ Reference - v1: plain FedAvg of all weights:
 | w3_fleet_s780 | 780 | fail(below_min) | acc_mean_4_domains | 0.683 | 0.023 -> 0.010 | 0.10 | peak_vram_gb=1.050 |
 | w3_fleet_s781 | 781 | pass | acc_mean_4_domains | 0.679 | 0.026 -> 0.010 | 0.10 | peak_vram_gb=1.090 |
 | w3_fleet_s782 | 782 | fail(below_min) | acc_mean_4_domains | 0.685 | 0.025 -> 0.011 | 0.10 | peak_vram_gb=1.090 |
+| w3_fleet_s783 | 783 | fail(below_min) | acc_mean_4_domains | 0.708 | 0.025 -> 0.010 | 0.10 | peak_vram_gb=1.090 |
+| w3_fleet_s784 | 784 | fail(below_min) | acc_mean_4_domains | 0.686 | 0.025 -> 0.012 | 0.10 | peak_vram_gb=1.090 |
 
 ## Known failures - challengers welcome
 
@@ -46,6 +48,8 @@ These runs of this repository did not pass the S rule. They are kept as they are
 | w3_fleet_s779 | 779 | fail(below_min) | 0.6571750000000001 < 0.6845 |
 | w3_fleet_s780 | 780 | fail(below_min) | 0.682925 < 0.6965 |
 | w3_fleet_s782 | 782 | fail(below_min) | 0.6848500000000001 < 0.6936 |
+| w3_fleet_s783 | 783 | fail(below_min) | 0.70785 < 0.7243 |
+| w3_fleet_s784 | 784 | fail(below_min) | 0.6859 < 0.694 |
 
 **Looking for challengers.** If you can make this method converge or pass on the same data and budget - a fix, a better setting, a bug report in `code/` - please open an Issue or a Pull Request with your change and the resulting `results/<run>/` files. The S rule above is the bar; a run that meets it will be added to this table with credit.
 
